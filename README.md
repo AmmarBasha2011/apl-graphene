@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة graphene للغة APL
 
 واجهات GraphQL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `graphene`.
